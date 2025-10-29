@@ -1,0 +1,40 @@
+/* --- Estilos principales --- */
+.barraNavegacion {
+    color: #fff;
+    letter-spacing: 0.5px; 
+}
+
+/* --- Encabezado principal --- */
+.titulo {
+    margin-top: 5vh;
+    text-shadow: 0 0 2px rgba(0,0,0,0.15); 
+}
+
+/* --- Carousel de frases --- */
+#carouselExample {
+    height: 8vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .texto {
+        margin: 0 auto;
+        padding: 0 10px; 
+    }
+
+    .barraNavegacion {
+        text-align: center; 
+    }
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa; 
+}
+
+.btn:hover {
+    opacity: 0.9; /* efecto al pasar el mouse */
+    transition: opacity 0.3s ease;
+}
